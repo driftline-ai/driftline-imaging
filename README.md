@@ -20,6 +20,14 @@ Our objective is to develop a photographer-oriented creative environment that co
 
 Rather than treating image generation as a collection of isolated prompts, Driftline Imaging approaches it as a structured photographic process.
 
+## Architecture Overview
+
+![Driftline Imaging Architecture](assets/architecture/Driftline_Imaging_Architecture.svg)
+
+The platform combines photographic intelligence, native MLX inference, unified memory research, and experimental scene intelligence.
+
+[Explore the architecture documentation](assets/architecture/README.md)
+
 ## Core Development Initiatives
 
 ### Driftline Composer
