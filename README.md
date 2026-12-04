@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/Driftline_Logo_White.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/Driftline_Logo_Black.png">
+    <img alt="Driftline Research Lab" src="assets/branding/Driftline_Logo_Black.png" width="200">
+  </picture>
+</p>
+
 # Driftline Imaging
 
 ### Photographic Intelligence · Native MLX Inference · Unified Memory Research
